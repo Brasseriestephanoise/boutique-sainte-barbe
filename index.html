@@ -29,10 +29,10 @@
 <noscript><div class="f">Activez JavaScript ou écrivez-nous : <a href="mailto:saintebarbeste@gmail.com">saintebarbeste@gmail.com</a></div></noscript>
 <script>
 (function(){var A='https://script.google.com/macros/s/AKfycbzKYPrjIaq2i1eQ5WCmKAgq59icqfetPsNqeL4_Jp3YWCUNRUBtNe-OkKgJcknyQWy5/exec',q=new URLSearchParams(location.search),u=A+'?api=page';
-['ref','page'].forEach(function(k){if(q.get(k))u+='&'+k+'='+encodeURIComponent(q.get(k));});
+['ref','page','caisse','saisie'].forEach(function(k){if(q.get(k))u+='&'+k+'='+encodeURIComponent(q.get(k));});
 function ko(){document.getElementById('ld').innerHTML='<b>Sainte-Barbe · Vive nous</b><p>La page n’a pas pu se charger.</p><p><a href="'+location.href+'">Réessayer</a> · <a href="mailto:saintebarbeste@gmail.com">saintebarbeste@gmail.com</a></p>';}
 fetch(u,{credentials:'omit'}).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(h){if(h.indexOf('<')<0)throw 0;document.open();document.write(h);document.close();
-document.title=q.get('page')==='cgv'?'CGV et mentions légales · T-shirts Sainte-Barbe':'T-shirt Sainte-Barbe 2026 « Vive nous » · Association Sainte-Barbe Saint-Étienne';
+document.title=q.get('caisse')?(q.get('saisie')?'Vente au stand · T-shirts Sainte-Barbe':'Caisse t-shirts · Sainte-Barbe'):q.get('page')==='cgv'?'CGV et mentions légales · T-shirts Sainte-Barbe':'T-shirt Sainte-Barbe 2026 « Vive nous » · Association Sainte-Barbe Saint-Étienne';
 if(location.hash)setTimeout(function(){var e=document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView();},60);}).catch(ko);})();
 </script>
 </body>
